@@ -1,9 +1,26 @@
-## Output Example
+# AI Resume Analyzer
 
-The system provides:
+## Description
+This project analyzes resumes and provides feedback such as strengths, weaknesses, missing skills, and suggestions using AI.
+
+## Features
+- Resume input system
+- AI-based feedback generation
+- Structured analysis output
+
+## Tech Used
+- Python
+- Prompt Engineering
+- ChatGPT
+
+## How to Run
+python resume_ai_free.py
+
+## Output Example
 - Strengths
 - Weaknesses
 - Missing skills
 - Suggestions
 
-It uses AI (ChatGPT) to generate intelligent feedback.
+## Author
+Mohan
