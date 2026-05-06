@@ -14,7 +14,7 @@ This project analyzes resumes and provides feedback such as strengths, weaknesse
 - ChatGPT
 
 ## How to Run
-python resume_ai_free.py
+python resume_ai.py
 
 ## Output Example
 - Strengths
